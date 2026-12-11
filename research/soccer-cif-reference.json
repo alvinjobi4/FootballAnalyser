@@ -1,0 +1,10 @@
+{
+  "source": "https://media.xiph.org/video/derf/y4m/soccer_cif.y4m",
+  "description": "Manual selected-object annotations from source frames, before inspecting detector output. Excludes partial people, background subjects and other unlabeled objects. Boxes are approximate. Kit labels describe visible colour.",
+  "frames": {
+    "0": [["red-front","person",[48,54,138,211],"red"],["red-back","person",[274,28,347,239],"red"],["ball-1","ball",[91,191,112,212],null]],
+    "5": [["red-front","person",[61,51,137,204],"red"],["red-back","person",[230,32,329,239],"red"],["ball-1","ball",[93,191,114,213],null]],
+    "150": [["red-near","person",[65,18,146,256],"red"],["ball-2","ball",[179,217,208,247],null]],
+    "155": [["red-near","person",[1,10,99,246],"red"],["ball-2","ball",[92,213,120,243],null]]
+  }
+}

@@ -1,0 +1,14 @@
+storage/*
+!storage/.gitkeep
+.env
+.venv/
+__pycache__/
+node_modules/
+dist/
+*.pt
+*.onnx
+*.mp4
+*.webm
+research/data/
+research/results/
+

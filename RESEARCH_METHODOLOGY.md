@@ -1,0 +1,4 @@
+# Evaluation protocol
+Split by match to prevent overlap. Annotators record clip ID, question, reference answer, answerability, intervals in seconds and evidence identifiers. Preserve licensing and record camera coverage. Have independent reviewers adjudicate disagreements.
+ 
+Compare direct video, selected frames, frames plus tracks, and question-driven evidence with validation. Fix the model revision, generation settings, question set and clip split. Record input sizes and budget differences. Score factual and tactical correctness, unsupported-claim fraction, citation entailment, interval overlap, abstention, latency, usage and estimated cost. Evaluate tracking only on labeled trajectories. Report sample sizes and uncertainty by question type. Phase 1 produces sampled visual evidence. No comparative experiments have been run.

@@ -1,0 +1,14 @@
+{
+  "dataset": "manual",
+  "clips": [
+    {
+      "clip_id": "clip-001",
+      "match_id": "match-001",
+      "split": "test",
+      "video": "data/clip-001.mp4",
+      "tracking": "data/clip-001/tracking.jsonl",
+      "calibrations": null,
+      "license_notes": "Record source and permitted research use here"
+    }
+  ]
+}

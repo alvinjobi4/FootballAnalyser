@@ -1,0 +1,17 @@
+{
+  "questions": [
+    {
+      "clip_id": "clip-001",
+      "question_id": "q001",
+      "question_type": "ball_localization",
+      "question": "Where is the visible ball at 5 seconds?",
+      "focus_seconds": 5.0,
+      "answerable": true,
+      "reference_answer": "Enter an independently annotated answer",
+      "intervals": [[4.9, 5.1]],
+      "evidence_ids": [],
+      "annotator": "",
+      "notes": ""
+    }
+  ]
+}
